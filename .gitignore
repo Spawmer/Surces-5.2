@@ -1,0 +1,68 @@
+# WarZone - sources Season 5 (cliente + servidor)
+# Copiar en la RAIZ del repositorio renombrado a: .gitignore
+# ANTES de agregar/subir los archivos.
+
+# --- Salidas de compilacion Visual Studio ---
+**/Release/
+**/Debug/
+**/x64/
+**/x86/
+**/.vs/
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.idb
+*.pch
+*.ipch
+*.sdf
+*.suo
+*.user
+*.aps
+*.ncb
+*.opensdf
+*.vc.db
+*.vc.opendb
+ipch/
+
+# --- Binarios compilados (el codigo es lo que importa) ---
+*.exe
+*.dll
+*.ocx
+
+# --- Assets del cliente/juego (pesan GB, no hacen falta para auditar) ---
+**/Data/
+*.ozj
+*.ozt
+*.bmd
+*.map
+*.att
+*.ozb
+*.wav
+*.mp3
+*.ogg
+*.avi
+*.mp4
+
+# --- Respaldos y temporales ---
+*.bak
+*.tmp
+*.log
+*.zip
+*.rar
+*.7z
+Thumbs.db
+Desktop.ini
+
+# --- Secretos: NUNCA subir con valores reales ---
+# Si un config hace falta para entender la estructura, subir una copia
+# llamada *.example.ini con las claves en blanco.
+**/config.ini
+**/Config.ini
+config.php
+*.key
+*.pem
+**/boost_*/doc/
+**/boost_*/libs/*/doc/
+**/boost_*/libs/*/example/
+**/boost_*/libs/*/test/
